@@ -7,7 +7,9 @@ Razões pelas quais um usuário precisa importar arquivos OST para a conta do Of
 Freqüentemente, queremos importar arquivos OST para a conta do Office 365 e, portanto, mencionamos alguns dos motivos pelos quais um usuário precisa importar seus arquivos do OST para o Office 365:
 
 ● Quando um usuário muda sua organização, ele precisa importar seus dados para a conta do Office 365.
+
 ● Outro motivo principal pelo qual um usuário importa OST para o Office 365 é evitar o tempo de inatividade.
+
 ● Se o usuário deseja evitar danos ou corrupção de arquivos, ele prefere salvar seus arquivos no formato de arquivo OST.
 
 ![](https://www.kdetools.com/aximg/ost/6.0/step-4.png)
@@ -21,10 +23,15 @@ Método manual de importação de arquivos OST para o formato Office 365
 O método manual é bastante difícil e demorado e não oferece garantia de resultado. Se você precisar importar arquivos do OST para o Office 365, sugere-se que evite usar esse método, pois mesmo uma única etapa incorreta pode levar à perda, danos e corrupção de dados. É sugerido que você opte por um OST confiável para o software Office 365. Abaixo, discutimos as etapas para importar OST para o tipo de arquivo do Office 365:
 
 ● Baixe, instale e execute o MS Outlook em seu sistema operacional.
+
 ● Faça um novo arquivo OST no Outlook.
+
 ● Selecione os arquivos que deseja importar.
+
 ● Navegue até um novo arquivo OST.
+
 ● Clique em ‘OK’.
+
 ● Clique em ‘Concluir’.
 
 Importar arquivo OST para Office 365 usando KDETools OST para ferramenta Office 365
