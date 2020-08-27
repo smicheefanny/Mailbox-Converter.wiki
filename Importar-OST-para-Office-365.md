@@ -12,7 +12,7 @@ Freqüentemente, queremos importar arquivos OST para a conta do Office 365 e, po
 
 ● Se o usuário deseja evitar danos ou corrupção de arquivos, ele prefere salvar seus arquivos no formato de arquivo OST.
 
-![](https://www.kdetools.com/aximg/ost/6.0/step-4.png)
+![](https://www.kdetools.com/aximg/ost/6.0/step-7.png)
 
 Maneiras de importar arquivos OST para a conta do Office 365
 
