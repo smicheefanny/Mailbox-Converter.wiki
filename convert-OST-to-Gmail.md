@@ -5,6 +5,7 @@ Still figuring for ways on how to convert OST to Gmail account? If the answer is
 Two Methods to Convert OST to Gmail Account
 
 ●	Use the Manual Method
+
 ●	Use a third-party tool
 
 Method 1: The Manual Method to Convert OST to Gmail Account
