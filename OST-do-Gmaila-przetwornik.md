@@ -5,6 +5,7 @@ Nadal zastanawiasz się, jak przekonwertować OST na konto Gmail? Jeśli odpowie
 Dwie metody konwersji OST na konto Gmail
 
 ● Użyj metody ręcznej
+
 ● Użyj narzędzia innej firmy
 
 Metoda 1: Ręczna metoda konwersji OST na konto Gmail
@@ -14,10 +15,15 @@ Konwertuj OST na konto Gmail przy użyciu metody archiwizacji pliku OST
 Użytkownik może konwertować pliki OST do Gmaila za pomocą pliku Archive OST. Użytkownik może konwertować całe pliki skrzynki pocztowej, w tym kalendarze, zadania, wiadomości e-mail, notatki itp. Metoda ta jest znana jako metoda automatycznej archiwizacji, która umożliwia użytkownikowi wybranie dni, w których użytkownik chce utworzyć kopię zapasową. Poniżej znajdują się kroki, które archiwizują pliki OST:
 
 ● Otwórz Outlooka.
+
 ● Przejdź do Narzędzia> Opcje> Autoarchiwizacja
+
 ● Kliknij „OK”.
+
 ● Wybierz lokalizację, w której chcesz zapisać plik „Autoarchiwizacja”.
+
 ● Kliknij OK.
+
 
 Metoda 2: Konwerter OST na Gmail do bezpośredniej konwersji OST na konto Gmail
 
@@ -39,5 +45,4 @@ Więcej informacji- [OST do Gmaila przetwornik](https://www.kdetools.com/ost/gma
 
 
 
-Konwertować
-OST do Gmaila
+Konwertować OST do Gmaila
