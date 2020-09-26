@@ -7,11 +7,17 @@ Conoscere i passaggi manuali per [Convertitore OST in PST](http://www.osttopst-c
 Conosci i passaggi "Importa ed esporta" per convertire OST in PST
 
 ● Apri ed esegui MS Outlook sul tuo sistema.
+
 ● Fare doppio clic sul pulsante "File".
+
 ● Fare clic sul pulsante "Importa ed esporta".
+
 ● Fare clic sulla scheda "Esporta in un file".
+
 ● Scegli gli elementi desiderati che devi convertire.
+
 ● Fare clic sull'opzione "Fine".
+
 
 Assicurati di non implementare i passaggi manuali per convertire OST in PST. non è sicuro e l'approccio giusto in quanto potresti danneggiare gli elementi della tua casella di posta. Il metodo manuale non consente la conversione dei file di grandi dimensioni poiché il limite di dimensione è fino a 2 GB.
 
