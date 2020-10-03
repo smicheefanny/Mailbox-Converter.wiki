@@ -7,10 +7,15 @@ Still, figuring for ways on how to migrate OST files to PST? If the answer is ye
 The user can migrate OST files to PST by using the Archive OST file. The user can migrate the entire mailbox files including calendars, tasks, emails, notes, and etc. The method is known as the auto-archive method that enables the user to select the days that the user wants to back-up. Below are the steps that archive the OST files:
 
 ●	Download, install, and run Outlook on your system.
+
 ●	Click on the ‘File’ option and select ‘Import and Export’ option.
+
 ●	Click on the ‘Next’ button and choose the PST file you want to convert.
+
 ●	Browse the file you to the desired location and click on the ‘Finish’ button.
+
 ●	Rename the file and create a password.
+
 ●	Click on the ‘Finish’ option.
 
 
