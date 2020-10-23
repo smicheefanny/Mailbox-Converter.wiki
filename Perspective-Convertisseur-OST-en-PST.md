@@ -22,14 +22,23 @@ Vous trouverez de nombreuses façons de convertir des fichiers OST en fichiers P
 Méthode 1: convertir la boîte aux lettres OST en fichier PST
 
 ● Connectez-vous dans votre Outlook pour convertir OST en fichiers PST
+
 ● Double-cliquez sur l'option Fichiers et accédez à l'onglet "Ouvrir et exporter".
+
 ● Appuyez sur l'onglet «Importer et exporter».
+
 ● Allez dans l'onglet «Exporter» et appuyez sur l'onglet «Suivant».
+
 ● Appuyez sur l'option "Fichier de données Outlook" et accédez à l'onglet "Suivant".
+
 ● Maintenant, choisissez les dossiers que vous souhaitez convertir au format PST.
+
 ● Cliquez sur l'onglet «Suivant».
+
 ● Parcourez les fichiers à l'emplacement où vous souhaitez enregistrer les fichiers PST.
+
 ● Cliquez sur «OK».
+
 
 **Méthode 2: Convertir les fichiers OST en fichiers PST à l'aide du convertisseur KDETools OST en PST**
 
