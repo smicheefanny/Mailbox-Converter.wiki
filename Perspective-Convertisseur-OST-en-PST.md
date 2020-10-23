@@ -1,5 +1,6 @@
 Savoir-faire pour convertir rapidement des fichiers OST en fichiers PST
 ![](https://www.kdetools.com/aximg/kde-logo.png)
+
 La plupart des utilisateurs savent déjà que Microsoft Outlook stocke la boîte aux lettres Exchange dans le fichier OST en mode hors connexion. Si un utilisateur apporte des modifications en mode hors ligne, les modifications sont enregistrées et mises à jour lorsque la connectivité Internet est restaurée. Dans ce blog, nous discuterons de deux méthodes pour **[convertir OST en PST](http://www.osttopst-converter.com/fr/convertir-ost-en-pst.html)**. Sélectionnez une méthode que vous trouvez appropriée, cependant, nous vous suggérons d'opter pour une méthode sûre et fiable, c'est-à-dire utiliser un outil tiers.
 
 Raisons courantes pour lesquelles les utilisateurs convertissent les fichiers OST en fichiers PST
