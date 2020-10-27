@@ -7,11 +7,17 @@ Una guía sobre el método gratuito para convertir OST a PST
 En esta sección, discutiremos el método gratuito para convertir OST a PST, sin embargo, es realmente importante que el usuario siga cada paso y no cometa ni un solo error, ya que un paso incorrecto puede provocar la pérdida de datos y la corrupción de datos. Siga los pasos a continuación y ejecútelos para convertir OST a PST utilizando un método gratuito, es decir, el método manual.
 
 ● Inicie y ejecute Outlook en su sistema operativo.
+
 ● Haga doble clic en la opción "Archivo".
+
 ● Haga clic con el botón derecho en el botón "Importar y exportar".
+
 ● Presione en la pestaña "Siguiente".
+
 ● Seleccione los archivos que necesita convertir.
+
 ● Examine los elementos seleccionados en la ubicación seleccionada.
+
 ● Haga clic con el botón derecho en la opción "Finalizar".
 
 Siguiendo los pasos anteriores, los usuarios pueden convertir OST a PST a través del método gratuito, así que asegúrese de implementar los pasos correctamente, ya que un paso incorrecto puede provocar la corrupción de datos. El método gratuito es arriesgado y puede llevar varias horas y aún no completar la conversión de datos. Existen múltiples desventajas, por lo que sugerimos no utilizar el método gratuito y optar solo por una poderosa herramienta de terceros.
