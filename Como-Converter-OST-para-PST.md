@@ -1,6 +1,6 @@
 Um guia sobre como converter OST para o formato de arquivo PST
 
-Você está procurando uma maneira direta de**[ converter OST em PST](https://www.kdetools.com/news/ost/v6.0/ost-to-pst-converter-6.0-successfully-launched.html)**? Se a resposta for sim, então não se preocupe, pois discutimos como converter arquivos OST para o formato PST sem problemas. Alguns problemas ocorrem nos arquivos OST à ​​medida que eles ficam corrompidos, inacessíveis e o desempenho geral dos arquivos OST também é afetado, de modo que a maioria dos usuários procura uma maneira de converter OST em PST e aproveitar melhores recursos. Neste blog, discutiremos como converter arquivos OST para o formato de arquivo PST.
+Você está procurando uma maneira direta de **[ converter OST em PST](https://www.kdetools.com/news/ost/v6.0/ost-to-pst-converter-6.0-successfully-launched.html)**? Se a resposta for sim, então não se preocupe, pois discutimos como converter arquivos OST para o formato PST sem problemas. Alguns problemas ocorrem nos arquivos OST à ​​medida que eles ficam corrompidos, inacessíveis e o desempenho geral dos arquivos OST também é afetado, de modo que a maioria dos usuários procura uma maneira de converter OST em PST e aproveitar melhores recursos. Neste blog, discutiremos como converter arquivos OST para o formato de arquivo PST.
 
 Etapas manuais para converter OST em PST
 
