@@ -1,6 +1,6 @@
 Poznaj szybki sposób importowania plików z OST do Office 365
 
-Czy jesteś wyczerpany poszukiwaniem niezawodnego rozwiązania, jak zaimportować pliki z Importuj OST do Office 365**[Importuj OST do Office 365](https://www.kdetools.com/ost/office365/)** w Internecie? Nie martw się, ponieważ ten blog zawiera wszystkie niezbędne szczegóły, które musisz znać, jeśli planujesz importować pliki z OST na konto Office 365. Na tym blogu omówimy dalej, dlaczego użytkownik musi importować pliki OST na konto Office 365 oraz w jaki sposób użytkownik może przeprowadzić ten proces bez narażania bezpieczeństwa danych.
+Czy jesteś wyczerpany poszukiwaniem niezawodnego rozwiązania, jak zaimportować pliki z **[Importuj OST do Office 365](https://www.kdetools.com/ost/office365/)** w Internecie? Nie martw się, ponieważ ten blog zawiera wszystkie niezbędne szczegóły, które musisz znać, jeśli planujesz importować pliki z OST na konto Office 365. Na tym blogu omówimy dalej, dlaczego użytkownik musi importować pliki OST na konto Office 365 oraz w jaki sposób użytkownik może przeprowadzić ten proces bez narażania bezpieczeństwa danych.
 
 Powody, dla których użytkownik musi importować pliki OST na konto Office 365
 
@@ -20,10 +20,15 @@ Ręczna metoda importowania plików OST do formatu Office 365
 Metoda ręczna jest dość trudna i czasochłonna i nie daje gwarancji efektu. Jeśli musisz zaimportować pliki z OST do Office 365, zaleca się unikanie korzystania z tej metody, ponieważ nawet jeden nieprawidłowy krok może doprowadzić do utraty, uszkodzenia i uszkodzenia danych. Zaleca się wybranie niezawodnego oprogramowania OST do Office 365. Poniżej omówiliśmy kroki, aby zaimportować OST do typu pliku Office 365:
 
 ● Pobierz, zainstaluj i uruchom MS Outlook w swoim systemie operacyjnym.
+
 ● Utwórz nowy plik OST w Outlooku.
+
 ● Wybierz pliki, które chcesz importować.
+
 ● Przejdź do nowego pliku OST.
+
 ● Kliknij „OK”.
+
 ● Kliknij „Zakończ”.
 
 Importuj plik OST do Office 365 za pomocą narzędzia KDETools OST do Office 365
