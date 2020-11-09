@@ -1,6 +1,7 @@
 Poznaj szybki sposób importowania plików z OST do Office 365
 
-Czy jesteś wyczerpany poszukiwaniem niezawodnego rozwiązania, jak zaimportować pliki z **[Importuj OST do Office 365](https://www.kdetools.com/ost/office365/)** w Internecie? Nie martw się, ponieważ ten blog zawiera wszystkie niezbędne szczegóły, które musisz znać, jeśli planujesz importować pliki z OST na konto Office 365. Na tym blogu omówimy dalej, dlaczego użytkownik musi importować pliki OST na konto Office 365 oraz w jaki sposób użytkownik może przeprowadzić ten proces bez narażania bezpieczeństwa danych.
+Czy jesteś wyczerpany poszukiwaniem niezawodnego rozwiązania, jak zaimportować pliki z **[OST do Office 365
+Migracja](https://www.kdetools.com/ost/office365/)** w Internecie? Nie martw się, ponieważ ten blog zawiera wszystkie niezbędne szczegóły, które musisz znać, jeśli planujesz importować pliki z OST na konto Office 365. Na tym blogu omówimy dalej, dlaczego użytkownik musi importować pliki OST na konto Office 365 oraz w jaki sposób użytkownik może przeprowadzić ten proces bez narażania bezpieczeństwa danych.
 
 Powody, dla których użytkownik musi importować pliki OST na konto Office 365
 
