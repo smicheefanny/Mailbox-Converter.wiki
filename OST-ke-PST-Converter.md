@@ -5,13 +5,21 @@ Sebagian besar pengguna lebih suka menangani data mereka dalam format file PST u
 Cari Tahu Cara Mengekspor OST ke PST Melalui Metode Manual
 
 ● Buka Outlook di mesin.
+
 ● Klik pada opsi 'Buka dan Ekspor'.
+
 ● Tekan pada tab 'Impor dan Ekspor'.
+
 ● Tekan tombol 'Ekspor'.
+
 ● Buka opsi 'Berikutnya'.
+
 ● Sekarang, pilih folder yang ingin Anda ekspor ke format PST.
+
 ● Klik pada tab 'Next'.
+
 ● Jelajahi folder di lokasi pada sistem.
+
 ● Klik 'OK'.
 
 KDETools OST ke PST Converter: Ekspor OST ke PST Dengan Aman dan Cepat
