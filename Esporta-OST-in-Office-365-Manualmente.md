@@ -3,6 +3,7 @@ Know-How per esportare OST in Office 365
 La maggior parte degli utenti spesso preferisce passare da OST a Office 365 poiché lo trova un'opzione più affidabile e sicura. Se stai cercando modi su come esportare OST in Office 365 manualmente e un metodo professionale, leggi il blog per scoprire quale metodo utilizzerai per esportare la casella di posta OST su O 365. In questo blog, abbiamo suggerito il modo manuale in dettaglio in modo che l'utente sappia quanto rischio è coinvolto nell'implementazione del modo manuale. In questo blog, abbiamo anche menzionato i motivi comuni che un utente dovrebbe considerare prima di provare a utilizzare il metodo manuale.
 
 **[Esporta OST in Office 365 manualmente](http://www.osttopst-converter.com/blog/best-method-to-import-ost-to-office-365.html)**
+
 ● Esegui e avvia Outlook sul tuo sistema operativo.
 
 ● Ora, fai doppio clic sul pulsante "File".
