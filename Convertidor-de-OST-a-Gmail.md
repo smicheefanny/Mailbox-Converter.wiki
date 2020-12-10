@@ -24,4 +24,4 @@ KDETools Conversor de OST a Gmail para exportar OST a Gmail directamente
 KDETools OST to Gmail Converter es una solución profesional para exportar OST a una cuenta de Gmail de forma directa y rápida. Utilice el software robusto para exportar OST a más de 15 formatos de archivo como PST, EML, vCal, EMLX, Office 365, Gmail, vCard, Exchange Server, PDF, HTML, etc. No hay restricciones de tamaño de archivo para exportar OST a Gmail cuenta. Utilice la herramienta para exportar OST a la cuenta de Gmail a través de la función "Filtrado de mensajes" y exportar elementos OST entre dos fechas. Los usuarios pueden ejecutar la conversión por lotes de OST a la cuenta de Gmail directamente. Realice una conversión selectiva y masiva de datos de OST a Gmail mediante el uso de la herramienta y evite optar por el método manual.
 Más información-
 
-**[Convertidor de OST a Gmail](https://www.kdetools.com/blog/convert-ost-to-pst-outlook-2016-2013-2010-2007.html)**
+**[Convertidor de OST a Gmail](https://www.kdetools.com/ost/gmail/)**
