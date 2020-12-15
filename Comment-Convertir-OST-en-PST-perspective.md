@@ -7,9 +7,13 @@ Raisons courantes pour lesquelles les utilisateurs convertissent les fichiers OS
 Dans cette section, nous énumérerons quelques raisons courantes pour lesquelles les utilisateurs recherchent des moyens de convertir des fichiers OST en fichiers PST:
 
 ● Lorsque l'utilisateur supprime accidentellement des éléments de boîte aux lettres
+
 ● Crash soudain du serveur
+
 ● Les fichiers OST deviennent inaccessibles
+
 ● S'ils ont besoin d'une sauvegarde pour leurs éléments de boîte aux lettres
+
 
 Deux méthodes pour convertir des fichiers OST en fichiers PST
 
