@@ -1,6 +1,6 @@
  A Guide on How to Convert OST to PST File Format
 
-Are you searching for a direct way to convert OST to PST? If the answer is yes, then don’t worry as we have discussed how to convert OST files to PST file format smoothly. Some problem occurs in the OST files as it gets corrupt, inaccessible and the overall performance of the OST files is also affected so most users look for a way to convert OST to PST and avail better features. In this blog, we will discuss how to convert OST files to PST file format.
+Are you searching for a direct way to convert OST to PST? If the answer is yes, then don’t worry as we have discussed how to convert OST files to PST file format smoothly. Some problem occurs in the OST files as it gets corrupt, inaccessible and the overall performance of the OST files is also affected so most users look for a way to **[convert OST to PST](https://www.kdetools.com/news/ost/v6.0/ost-to-pst-converter-6.0-successfully-launched.html)** and avail better features. In this blog, we will discuss how to convert OST files to PST file format.
 
 Manual Steps to Convert OST to PST
 
