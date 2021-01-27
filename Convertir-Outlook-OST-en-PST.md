@@ -30,6 +30,7 @@ Option de l'assistant d'importation et d'exportation
 
 ● Cliquez sur l'option «Terminer».
 
+![](https://www.kdetools.com/aximg/ost/6.0/step-4.png)
 
 Les étapes manuelles mentionnées ci-dessus sont complexes et difficiles et nous suggérons à nos lecteurs d'éviter de les utiliser car en mettant en œuvre les étapes, vous pouvez effacer vos données. La méthode manuelle est risquée, complexe et prend du temps. Même une mauvaise étape ou manquer une étape peut entraîner la perte de données et la corruption. Nous vous suggérons fortement de ne pas utiliser les étapes manuelles et d'opter pour un convertisseur OST en PST professionnel.
 
