@@ -39,5 +39,7 @@ Convert Outlook OST to PST Quickly: KDETools OST to PST Converter
 KDETools OST to PST converter facilitates the user to convert OST to PST securely as it has advanced features. The software maintains the folder hierarchy and Email elements such as Subject, Images, Date, Attachments, Emails, Cc, Bcc, To, Notes and etc. The tool executes a risk-free conversion and converts OST to various formats such as MBOX, Gmail, vCard, EML, vCal, MSG, HTML, Office 365, NSF, Zimbra, PST, EMLX, and etc. 
  
 Summary-  This blog mentions the details on how to convert OST to PST securely without risking the safety of the data. Read the blog to discover a safe and quick method to convert OST into the selected file format without taking any risk.
+
+
 More info-
 **[How to Convert OST to PST](http://www.osttopst-converter.com)**
