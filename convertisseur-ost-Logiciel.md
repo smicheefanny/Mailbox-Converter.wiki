@@ -1,0 +1,3 @@
+L'outil de suite de conversion OST en PST de manière fiable, polyvalente et convertit en toute sécurité les fichiers OST inaccessibles en PST. En utilisant son outil, vous pouvez sélectionner les fichiers que vous souhaitez exporter d'OST vers Outlook PST. Cet outil de migration OST vers PST est le moyen idéal pour assurer une conversion de courrier électronique sûre et efficace. Cet outil pour convertir et convertir OST en fichier PST, fichiers Office 365, Zimbra, Gmail, EML, EMLX, vCard, ICS, MSG, PST, serveur Live Exchange, MBOX et etc.......
+
+**[convertisseur ost Logiciel](https://www.kdetools.com/ost/fr/)**
