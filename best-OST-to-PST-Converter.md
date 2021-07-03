@@ -1,0 +1,3 @@
+With  best OST to PST Converter, you may export OST to PST and also save all items like-emails, sent items, deleted items, drafts, outbox contacts, inbox, calendars, and notes (To, Cc, Bcc, Subject, From, Object, Date, and Time). This tool easily convert OST file to PST and other file formats such as Gmail, Office 365, live exchange sever, zimbra, MBOX, EML, EMLX, NSF, HTML, PDF, OLM, and etc.
+
+Info- https://www.kdetools.com/how-to/restore-ost-files-in-outlook-2016.html
