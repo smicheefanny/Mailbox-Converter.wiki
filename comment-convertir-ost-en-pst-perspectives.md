@@ -1,0 +1,3 @@
+Essayez l'outil de conversion de fichiers ost transférez rapidement les éléments de la boîte aux lettres ost au format Outlook PST en quelques clics simples, tout en préservant le format de données d'origine. Cet outil de conversion ost en pst permet à l'utilisateur de migrer directement OST vers Office 365. C'est la bonne méthode pour convertir ost en pst, PST, vCard, vCal, Gmail, Office 365, serveur d'échange en direct, zimbra, MBOX, EML, EMLX , NSF, HTML, PDF, OLM, etc. L'outil prend en charge toutes les versions du système d'exploitation Windows. Pour en savoir plus sur l'outil...
+
+**[comment convertir ost en pst perspectives](https://www.kdetools.com/ost/fr/)**
