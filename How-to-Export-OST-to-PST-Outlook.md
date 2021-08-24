@@ -1,0 +1,3 @@
+To convert OST file to PST file and also save OST files in Outlook PST file by helping OST file converter software. This software is the good method tool to transfer OST files into new Outlook PST file and also shift OST emails properties in Outlook PST file like- TO, Bcc, Cc, Subject, date, from, and etc. It is great way to conversion OST to PST Outlook files format, EML, Zimbra, OLM, vCard, Cal, Gmail, Office 365, Love Exchange Server, PDF, NSF, EMLX, MSG, MBOX, etc.
+OST to PST Converter 
+http://www.osttopst-converter.com/blog/how-to-convert-ost-to-pst.html
